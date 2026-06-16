@@ -1,0 +1,13 @@
+services:
+  santorini-battle:
+    build: .
+    container_name: santorini-battle
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4173:4173"
+    environment:
+      NODE_ENV: production
+      PORT: 4173
+      PUBLIC_ORIGIN: "https://santorini.example.com"
+      OPENROUTER_API_KEY: ""
+      SERVER_LLM_PASSWORD: ""
